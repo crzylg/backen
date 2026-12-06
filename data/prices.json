@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:38:16.419Z",
+  "generatedAt": "2026-12-06T11:31:58.437Z",
   "country": "DE",
   "source": "Open Food Facts - Open Prices (https://prices.openfoodfacts.org)",
   "okCount": 3,
@@ -54,7 +54,7 @@
     "lemon": {
       "status": "ok",
       "pricePerUnit": 0.79,
-      "sampleCount": 6,
+      "sampleCount": 4,
       "categoryTag": "lemons",
       "broad": false
     },
