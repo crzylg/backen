@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:02:06.051Z",
+  "generatedAt": "2026-12-17T09:24:18.883Z",
   "country": "DE",
   "source": "Open Food Facts - Open Prices (https://prices.openfoodfacts.org)",
   "okCount": 2,
@@ -52,20 +52,16 @@
       "status": "not_found"
     },
     "lemon": {
-      "status": "ok",
-      "pricePerUnit": 1.54,
-      "sampleCount": 2,
-      "categoryTag": "lemons",
-      "broad": false
+      "status": "not_found"
     },
     "couverture": {
       "status": "not_found"
     },
     "gelatine": {
-      "status": "error"
+      "status": "not_found"
     },
     "cream_stiffener": {
-      "status": "error"
+      "status": "not_found"
     },
     "fresh_yeast": {
       "status": "not_found"
@@ -77,7 +73,7 @@
       "status": "not_found"
     },
     "cinnamon": {
-      "status": "error"
+      "status": "not_found"
     },
     "vanilla_extract": {
       "status": "not_found"
@@ -86,22 +82,26 @@
       "status": "not_found"
     },
     "honey": {
-      "status": "error"
+      "status": "not_found"
     },
     "raisins": {
-      "status": "error"
+      "status": "not_found"
     },
     "coconut_flakes": {
-      "status": "error"
+      "status": "ok",
+      "pricePerUnit": 0.00157,
+      "sampleCount": 2,
+      "categoryTag": "coconuts",
+      "broad": true
     },
     "cornstarch": {
-      "status": "error"
+      "status": "not_found"
     },
     "buttermilk": {
-      "status": "error"
+      "status": "not_found"
     },
     "yogurt": {
-      "status": "error"
+      "status": "not_found"
     },
     "quark": {
       "status": "error"
@@ -110,7 +110,7 @@
       "status": "error"
     },
     "marzipan": {
-      "status": "not_found"
+      "status": "error"
     }
   }
 }
