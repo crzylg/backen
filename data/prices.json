@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T09:24:18.883Z",
+  "generatedAt": "2026-12-18T09:16:29.324Z",
   "country": "DE",
   "source": "Open Food Facts - Open Prices (https://prices.openfoodfacts.org)",
-  "okCount": 2,
+  "okCount": 1,
   "total": 33,
   "prices": {
     "flour": {
-      "status": "not_found"
+      "status": "error"
     },
     "sugar": {
       "status": "not_found"
@@ -58,50 +58,46 @@
       "status": "not_found"
     },
     "gelatine": {
-      "status": "not_found"
+      "status": "error"
     },
     "cream_stiffener": {
       "status": "not_found"
     },
     "fresh_yeast": {
-      "status": "not_found"
+      "status": "error"
     },
     "dry_yeast": {
       "status": "not_found"
     },
     "baking_soda": {
-      "status": "not_found"
+      "status": "error"
     },
     "cinnamon": {
-      "status": "not_found"
+      "status": "error"
     },
     "vanilla_extract": {
-      "status": "not_found"
+      "status": "error"
     },
     "ground_almonds": {
-      "status": "not_found"
+      "status": "error"
     },
     "honey": {
-      "status": "not_found"
+      "status": "error"
     },
     "raisins": {
-      "status": "not_found"
+      "status": "error"
     },
     "coconut_flakes": {
-      "status": "ok",
-      "pricePerUnit": 0.00157,
-      "sampleCount": 2,
-      "categoryTag": "coconuts",
-      "broad": true
+      "status": "error"
     },
     "cornstarch": {
-      "status": "not_found"
+      "status": "error"
     },
     "buttermilk": {
       "status": "not_found"
     },
     "yogurt": {
-      "status": "not_found"
+      "status": "error"
     },
     "quark": {
       "status": "error"
