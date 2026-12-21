@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:06:25.580Z",
+  "generatedAt": "2026-12-21T10:13:41.119Z",
   "country": "DE",
   "source": "Open Food Facts - Open Prices (https://prices.openfoodfacts.org)",
   "okCount": 2,
@@ -104,13 +104,13 @@
       "status": "not_found"
     },
     "quark": {
-      "status": "error"
+      "status": "not_found"
     },
     "mascarpone": {
-      "status": "error"
+      "status": "not_found"
     },
     "marzipan": {
-      "status": "error"
+      "status": "not_found"
     }
   }
 }
